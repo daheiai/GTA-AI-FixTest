@@ -1,0 +1,5 @@
+.DS_Store
+participant_pack/.venv/
+participant_pack/.deps/
+participant_pack/.tools/
+participant_pack/.work/
